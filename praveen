@@ -1,2 +1,12 @@
 praveen
 pagadala
+
+1. cat  /etc/nginx/default.d/ip.conf
+2.cat /eOffice/JApps/APPS/PIMS-WS/war-deploy/PIMS-WS/NewPimsProperties.properties
+3.tail -f /eOffice/PHPLogs/Portal/logs/error.log
+4./etc/systemd/system/ParichayProxy.service
+5.vim /etc/zabbix/zabbix_agent2.conf
+6.mv /etc/nginx/conf.d/shipng.conf  /etc/nginx/conf.d/psa.conf
+7.systemctl restart nginx.service ParichayProxy.service
+8.
+
